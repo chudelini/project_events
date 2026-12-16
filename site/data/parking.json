@@ -282,5 +282,5 @@
       "access": "unknown"
     }
   ],
-  "warning": null
+  "warning": "Nie udało się odświeżyć parkingów; pokazujemy ostatnią dostępną bazę."
 }
