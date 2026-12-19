@@ -1,9 +1,9 @@
 {
   "title": "Kraków po godzinach",
-  "generatedAt": "2026-12-16T18:58:44.188757+01:00",
+  "generatedAt": "2026-12-19T14:15:22.718871+01:00",
   "windowDays": 30,
-  "from": "2026-12-16",
-  "until": "2027-01-15",
+  "from": "2026-12-19",
+  "until": "2027-01-18",
   "siteUrl": "https://chudelini.github.io/project_events/",
   "sources": [
     {
@@ -12,8 +12,8 @@
       "url": "https://muzeumkrakowa.pl/kalendarium",
       "parser": "museum",
       "status": "ok",
-      "count": 18,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00"
+      "count": 20,
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00"
     },
     {
       "id": "archeologiczne",
@@ -21,8 +21,8 @@
       "url": "https://ma.krakow.pl/events/",
       "parser": "tribe",
       "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00"
+      "count": 0,
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00"
     },
     {
       "id": "aixv",
@@ -32,7 +32,7 @@
       "category": "ai",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00"
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00"
     },
     {
       "id": "nck",
@@ -41,7 +41,7 @@
       "parser": "nck",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00"
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00"
     },
     {
       "id": "sii",
@@ -51,366 +51,12 @@
       "category": "ai",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00"
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00"
     }
   ],
   "parkingCheckedAt": "2026-10-28T15:05:41.685491+01:00",
   "parkingWarning": "Nie udało się odświeżyć parkingów; pokazujemy ostatnią dostępną bazę.",
   "events": [
-    {
-      "id": "6b508827dfc68182ac6e7718@krakow-po-godzinach",
-      "sourceId": "muzeum-krakowa",
-      "sourceName": "Muzeum Krakowa",
-      "title": "Po śladach krakowskich szopkarzy – oprowadzanie dla rodziców w ramach Muzeum od Kołyski",
-      "url": "https://muzeumkrakowa.pl/kalendarium/po-sladach-krakowskich-szopkarzy-oprowadzanie-dla-rodzicow-w-ramach-muzeum-od-kolyski",
-      "start": "2026-12-17T10:30:00+01:00",
-      "end": null,
-      "venue": "Pałac Krzysztofory",
-      "address": "Rynek Główny 35, 31-011 Kraków",
-      "description": "89 lat temu Jerzy Dobrzycki zorganizował pierwszy Konkurs Szopek Krakowskich, który do dziś pozostaje jednym z najważniejszych wydarzeń związanych z szopkarstwem. Dzięki…",
-      "category": "historia",
-      "language": "do sprawdzenia",
-      "price": "30 zł",
-      "free": false,
-      "status": "confirmed",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "timeUnknown": false,
-      "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
-      "coordinates": [
-        50.0628889,
-        19.936369
-      ],
-      "parking": [
-        {
-          "id": "way/1565834021",
-          "name": "Parking z mapy OpenStreetMap",
-          "coordinates": [
-            50.0661974,
-            19.9354564
-          ],
-          "fee": "unknown",
-          "access": "unknown",
-          "distanceMeters": 374,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0661974%2C19.9354564",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564",
-          "osmUrl": "https://www.openstreetmap.org/way/1565834021"
-        },
-        {
-          "id": "way/1396231184",
-          "name": "Parking z mapy OpenStreetMap",
-          "coordinates": [
-            50.0630714,
-            19.9303023
-          ],
-          "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
-        }
-      ]
-    },
-    {
-      "id": "d21db71b40549e43dede086f@krakow-po-godzinach",
-      "sourceId": "muzeum-krakowa",
-      "sourceName": "Muzeum Krakowa",
-      "title": "Kostium na każdą legendę „Dwie wieże, hejnalista i krakowskie gołębie”",
-      "url": "https://muzeumkrakowa.pl/kalendarium/kostium-na-kazda-legende-dwie-wieze-hejnalista-i-krakowskie-golebie",
-      "start": "2026-12-19T10:00:00+01:00",
-      "end": null,
-      "venue": "Pałac Krzysztofory",
-      "address": "Rynek Główny 35, 31-011 Kraków",
-      "description": "Rynek krakowski jest nie tylko piękny i wspaniały, ale skrywa również mnóstwo sekretów i legend! Sam Kościół Mariacki znany jest z niejednej takiej historii. Patrząc na…",
-      "category": "historia",
-      "language": "do sprawdzenia",
-      "price": "Bezpłatne",
-      "free": true,
-      "status": "confirmed",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "timeUnknown": false,
-      "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
-      "coordinates": [
-        50.0628889,
-        19.936369
-      ],
-      "parking": [
-        {
-          "id": "way/1565834021",
-          "name": "Parking z mapy OpenStreetMap",
-          "coordinates": [
-            50.0661974,
-            19.9354564
-          ],
-          "fee": "unknown",
-          "access": "unknown",
-          "distanceMeters": 374,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0661974%2C19.9354564",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564",
-          "osmUrl": "https://www.openstreetmap.org/way/1565834021"
-        },
-        {
-          "id": "way/1396231184",
-          "name": "Parking z mapy OpenStreetMap",
-          "coordinates": [
-            50.0630714,
-            19.9303023
-          ],
-          "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
-        }
-      ]
-    },
-    {
-      "id": "c85178681ef80e8941a3fbfe@krakow-po-godzinach",
-      "sourceId": "muzeum-krakowa",
-      "sourceName": "Muzeum Krakowa",
-      "title": "Gra miejska: Po śladach szopek krakowskich pt. \"Teatr szopki\"",
-      "url": "https://muzeumkrakowa.pl/kalendarium/gra-miejska-po-sladach-szopek-krakowskich-pt-teatr-szopki",
-      "start": "2026-12-19T10:00:00+01:00",
-      "end": null,
-      "venue": "Pałac Krzysztofory",
-      "address": "Rynek Główny 35, 31-011 Kraków",
-      "description": "Muzeum Krakowa zaprasza na tegoroczną edycję gry miejskiej „Śladami szopek krakowskich” pod tytułem „Teatr szopki”. Tradycja szopkarstwa sięga w Krakowie średniowiecza…",
-      "category": "kultura",
-      "language": "do sprawdzenia",
-      "price": "Bezpłatne",
-      "free": true,
-      "status": "confirmed",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "timeUnknown": false,
-      "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
-      "coordinates": [
-        50.0628889,
-        19.936369
-      ],
-      "parking": [
-        {
-          "id": "way/1565834021",
-          "name": "Parking z mapy OpenStreetMap",
-          "coordinates": [
-            50.0661974,
-            19.9354564
-          ],
-          "fee": "unknown",
-          "access": "unknown",
-          "distanceMeters": 374,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0661974%2C19.9354564",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564",
-          "osmUrl": "https://www.openstreetmap.org/way/1565834021"
-        },
-        {
-          "id": "way/1396231184",
-          "name": "Parking z mapy OpenStreetMap",
-          "coordinates": [
-            50.0630714,
-            19.9303023
-          ],
-          "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
-        }
-      ]
-    },
-    {
-      "id": "a592c67f82cab3f4965c024e@krakow-po-godzinach",
-      "sourceId": "muzeum-krakowa",
-      "sourceName": "Muzeum Krakowa",
-      "title": "Światło formy – warsztaty projektowania lamp w duchu lat 70.",
-      "url": "https://muzeumkrakowa.pl/kalendarium/swiatlo-formy-warsztaty-projektowania-lamp-w-duchu-lat-70-1",
-      "start": "2026-12-19T10:00:00+01:00",
-      "end": null,
-      "venue": "Muzeum Podgórza",
-      "address": "ul. Bolesława Limanowskiego 51, 30-551 Kraków",
-      "description": "Czy zastanawialiście się kiedyś, jak przenieść klimat krakowskiego Forum do własnego wnętrza? Podczas naszych warsztatów poczujecie się jak projektanci z lat 70. kiedy w…",
-      "category": "kultura",
-      "language": "do sprawdzenia",
-      "price": "50 zł",
-      "free": false,
-      "status": "confirmed",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Muzeum+Podg%C3%B3rza+ul.+Boles%C5%82awa+Limanowskiego+51%2C+30-551+Krak%C3%B3w",
-      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Muzeum+Podg%C3%B3rza+ul.+Boles%C5%82awa+Limanowskiego+51%2C+30-551+Krak%C3%B3w",
-      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Muzeum+Podg%C3%B3rza+ul.+Boles%C5%82awa+Limanowskiego+51%2C+30-551+Krak%C3%B3w",
-      "timeUnknown": false,
-      "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
-      "coordinates": [
-        50.0427035,
-        19.9606756
-      ],
-      "parking": [
-        {
-          "id": "way/637290295",
-          "name": "Parking z mapy OpenStreetMap",
-          "coordinates": [
-            50.041726,
-            19.9621907
-          ],
-          "fee": "unknown",
-          "access": "unknown",
-          "distanceMeters": 153,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.041726%2C19.9621907",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.041726%2C19.9621907",
-          "osmUrl": "https://www.openstreetmap.org/way/637290295"
-        },
-        {
-          "id": "way/533004978",
-          "name": "Parking z mapy OpenStreetMap",
-          "coordinates": [
-            50.0405945,
-            19.9584342
-          ],
-          "fee": "no",
-          "access": "yes",
-          "distanceMeters": 284,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0405945%2C19.9584342",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0405945%2C19.9584342",
-          "osmUrl": "https://www.openstreetmap.org/way/533004978"
-        }
-      ]
-    },
-    {
-      "id": "a921408aab132e4a91b3be98@krakow-po-godzinach",
-      "sourceId": "muzeum-krakowa",
-      "sourceName": "Muzeum Krakowa",
-      "title": "Szopki w mieście - spacer edukacyjny",
-      "url": "https://muzeumkrakowa.pl/kalendarium/szopki-w-miescie-spacer-edukacyjny-11",
-      "start": "2026-12-19T11:00:00+01:00",
-      "end": null,
-      "venue": "Pałac Krzysztofory",
-      "address": "Rynek Główny 35, 31-011 Kraków",
-      "description": "Prawie czterdzieści misternie wykonanych szopek krakowskich autorstwa wielokrotnie nagradzanych szopkarzy zostało rozmieszczonych w przestrzeni miasta: w szklanych…",
-      "category": "historia",
-      "language": "do sprawdzenia",
-      "price": "32 zł",
-      "free": false,
-      "status": "confirmed",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "timeUnknown": false,
-      "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
-      "coordinates": [
-        50.0628889,
-        19.936369
-      ],
-      "parking": [
-        {
-          "id": "way/1565834021",
-          "name": "Parking z mapy OpenStreetMap",
-          "coordinates": [
-            50.0661974,
-            19.9354564
-          ],
-          "fee": "unknown",
-          "access": "unknown",
-          "distanceMeters": 374,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0661974%2C19.9354564",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564",
-          "osmUrl": "https://www.openstreetmap.org/way/1565834021"
-        },
-        {
-          "id": "way/1396231184",
-          "name": "Parking z mapy OpenStreetMap",
-          "coordinates": [
-            50.0630714,
-            19.9303023
-          ],
-          "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
-        }
-      ]
-    },
-    {
-      "id": "8ec4bd1e5e2813c6aadea1e9@krakow-po-godzinach",
-      "sourceId": "archeologiczne",
-      "sourceName": "Muzeum Archeologiczne",
-      "title": "Archeonauci. Misja: przeszłość",
-      "url": "https://ma.krakow.pl/event/archeonauci-misja-przeszlosc-4-2-2/",
-      "start": "2026-12-19T12:00:00+01:00",
-      "end": "2026-12-19T14:00:00+01:00",
-      "venue": "Gmach główny Muzeum Archeologiczne w Krakwie",
-      "address": "Senacka 3, Kraków",
-      "description": "warsztaty rodzinne",
-      "category": "historia",
-      "language": "do sprawdzenia",
-      "price": "25zł",
-      "free": false,
-      "status": "confirmed",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gmach+g%C5%82%C3%B3wny+Muzeum+Archeologiczne+w+Krakwie+Senacka+3%2C+Krak%C3%B3w",
-      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Gmach+g%C5%82%C3%B3wny+Muzeum+Archeologiczne+w+Krakwie+Senacka+3%2C+Krak%C3%B3w",
-      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Gmach+g%C5%82%C3%B3wny+Muzeum+Archeologiczne+w+Krakwie+Senacka+3%2C+Krak%C3%B3w",
-      "timeUnknown": false,
-      "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
-      "coordinates": [
-        50.0576559,
-        19.9366789
-      ],
-      "parking": [
-        {
-          "id": "way/234010338",
-          "name": "Parking franciszkanów",
-          "coordinates": [
-            50.0583338,
-            19.9361478
-          ],
-          "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 84,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0583338%2C19.9361478",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0583338%2C19.9361478",
-          "osmUrl": "https://www.openstreetmap.org/way/234010338"
-        },
-        {
-          "id": "way/1530166024",
-          "name": "Parking z mapy OpenStreetMap",
-          "coordinates": [
-            50.057194,
-            19.9393905
-          ],
-          "fee": "unknown",
-          "access": "unknown",
-          "distanceMeters": 200,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.057194%2C19.9393905",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.057194%2C19.9393905",
-          "osmUrl": "https://www.openstreetmap.org/way/1530166024"
-        }
-      ]
-    },
     {
       "id": "bdce618ee42f49d820cc25f5@krakow-po-godzinach",
       "sourceId": "muzeum-krakowa",
@@ -434,7 +80,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -493,7 +139,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -552,7 +198,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -611,7 +257,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -670,7 +316,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
       "coordinates": [
         50.0462364,
         19.9541481
@@ -729,7 +375,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
       "coordinates": [
         50.08784,
         19.878055
@@ -788,7 +434,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
       "coordinates": [
         50.0427035,
         19.9606756
@@ -847,7 +493,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -906,7 +552,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -939,6 +585,65 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
           "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
           "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+        }
+      ]
+    },
+    {
+      "id": "fd7f22c486c16859234d0f59@krakow-po-godzinach",
+      "sourceId": "muzeum-krakowa",
+      "sourceName": "Muzeum Krakowa",
+      "title": "Oprowadzanie kuratorskie po wystawie Hotel Forum",
+      "url": "https://muzeumkrakowa.pl/kalendarium/oprowadzanie-kuratorskie-po-wystawie-hotel-forum-8",
+      "start": "2027-01-08T17:00:00+01:00",
+      "end": null,
+      "venue": "Muzeum Podgórza",
+      "address": "ul. Bolesława Limanowskiego 51, 30-551 Kraków",
+      "description": "Wyrazisty w architektonicznej formie, znakomity przykład brutalizmu, żelbetowa dominanta krajobrazu niegdyś kameralnego Ludwinowa. Hotel Forum nie miał szczęścia do…",
+      "category": "historia",
+      "language": "do sprawdzenia",
+      "price": "Sprawdź u organizatora",
+      "free": null,
+      "status": "confirmed",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Muzeum+Podg%C3%B3rza+ul.+Boles%C5%82awa+Limanowskiego+51%2C+30-551+Krak%C3%B3w",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Muzeum+Podg%C3%B3rza+ul.+Boles%C5%82awa+Limanowskiego+51%2C+30-551+Krak%C3%B3w",
+      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Muzeum+Podg%C3%B3rza+ul.+Boles%C5%82awa+Limanowskiego+51%2C+30-551+Krak%C3%B3w",
+      "timeUnknown": false,
+      "createdAt": "2026-12-19T14:15:22.718871+01:00",
+      "modifiedAt": "2026-12-19T14:15:22.718871+01:00",
+      "sequence": 0,
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
+      "coordinates": [
+        50.0427035,
+        19.9606756
+      ],
+      "parking": [
+        {
+          "id": "way/637290295",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.041726,
+            19.9621907
+          ],
+          "fee": "unknown",
+          "access": "unknown",
+          "distanceMeters": 153,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.041726%2C19.9621907",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.041726%2C19.9621907",
+          "osmUrl": "https://www.openstreetmap.org/way/637290295"
+        },
+        {
+          "id": "way/533004978",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0405945,
+            19.9584342
+          ],
+          "fee": "no",
+          "access": "yes",
+          "distanceMeters": 284,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0405945%2C19.9584342",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0405945%2C19.9584342",
+          "osmUrl": "https://www.openstreetmap.org/way/533004978"
         }
       ]
     },
@@ -965,7 +670,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -1002,6 +707,65 @@
       ]
     },
     {
+      "id": "bc5f66b61052df134c005c2b@krakow-po-godzinach",
+      "sourceId": "muzeum-krakowa",
+      "sourceName": "Muzeum Krakowa",
+      "title": "Pokaz filmu „Brutal znad Wisły. Biografia Hotelu Forum” w reż. Dominiki Mietelskiej-Jareckiej.",
+      "url": "https://muzeumkrakowa.pl/kalendarium/pokaz-filmu-brutal-znad-wisly-biografia-hotelu-forum-w-rez-dominiki-mietelskiej-jareckiej",
+      "start": "2027-01-09T12:00:00+01:00",
+      "end": null,
+      "venue": "Muzeum Podgórza",
+      "address": "ul. Bolesława Limanowskiego 51, 30-551 Kraków",
+      "description": "Program spotkania i zasady udziału znajdziesz na stronie organizatora.",
+      "category": "historia",
+      "language": "do sprawdzenia",
+      "price": "Bezpłatne",
+      "free": true,
+      "status": "confirmed",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Muzeum+Podg%C3%B3rza+ul.+Boles%C5%82awa+Limanowskiego+51%2C+30-551+Krak%C3%B3w",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Muzeum+Podg%C3%B3rza+ul.+Boles%C5%82awa+Limanowskiego+51%2C+30-551+Krak%C3%B3w",
+      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Muzeum+Podg%C3%B3rza+ul.+Boles%C5%82awa+Limanowskiego+51%2C+30-551+Krak%C3%B3w",
+      "timeUnknown": false,
+      "createdAt": "2026-12-19T14:15:22.718871+01:00",
+      "modifiedAt": "2026-12-19T14:15:22.718871+01:00",
+      "sequence": 0,
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
+      "coordinates": [
+        50.0427035,
+        19.9606756
+      ],
+      "parking": [
+        {
+          "id": "way/637290295",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.041726,
+            19.9621907
+          ],
+          "fee": "unknown",
+          "access": "unknown",
+          "distanceMeters": 153,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.041726%2C19.9621907",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.041726%2C19.9621907",
+          "osmUrl": "https://www.openstreetmap.org/way/637290295"
+        },
+        {
+          "id": "way/533004978",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0405945,
+            19.9584342
+          ],
+          "fee": "no",
+          "access": "yes",
+          "distanceMeters": 284,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0405945%2C19.9584342",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0405945%2C19.9584342",
+          "osmUrl": "https://www.openstreetmap.org/way/533004978"
+        }
+      ]
+    },
+    {
       "id": "c5fef9897f2fe4f8d7d311a5@krakow-po-godzinach",
       "sourceId": "muzeum-krakowa",
       "sourceName": "Muzeum Krakowa",
@@ -1024,7 +788,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -1083,7 +847,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
       "coordinates": [
         50.0567547,
         19.9273749
@@ -1142,7 +906,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-16T18:58:44.188757+01:00",
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
       "coordinates": [
         50.08784,
         19.878055
@@ -1175,6 +939,301 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0870513%2C19.8752515",
           "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0870513%2C19.8752515",
           "osmUrl": "https://www.openstreetmap.org/way/339126109"
+        }
+      ]
+    },
+    {
+      "id": "739456cfcbc1b2ae85443d17@krakow-po-godzinach",
+      "sourceId": "muzeum-krakowa",
+      "sourceName": "Muzeum Krakowa",
+      "title": "Szopki w mieście - spacer edukacyjny",
+      "url": "https://muzeumkrakowa.pl/kalendarium/szopki-w-miescie-spacer-edukacyjny-19",
+      "start": "2027-01-16T11:00:00+01:00",
+      "end": null,
+      "venue": "Pałac Krzysztofory",
+      "address": "Rynek Główny 35, 31-011 Kraków",
+      "description": "Prawie czterdzieści misternie wykonanych szopek krakowskich autorstwa wielokrotnie nagradzanych szopkarzy zostało rozmieszczonych w przestrzeni miasta: w szklanych…",
+      "category": "historia",
+      "language": "do sprawdzenia",
+      "price": "32 zł",
+      "free": false,
+      "status": "confirmed",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "timeUnknown": false,
+      "createdAt": "2026-12-19T14:15:22.718871+01:00",
+      "modifiedAt": "2026-12-19T14:15:22.718871+01:00",
+      "sequence": 0,
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
+      "coordinates": [
+        50.0628889,
+        19.936369
+      ],
+      "parking": [
+        {
+          "id": "way/1565834021",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0661974,
+            19.9354564
+          ],
+          "fee": "unknown",
+          "access": "unknown",
+          "distanceMeters": 374,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0661974%2C19.9354564",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564",
+          "osmUrl": "https://www.openstreetmap.org/way/1565834021"
+        },
+        {
+          "id": "way/1396231184",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0630714,
+            19.9303023
+          ],
+          "fee": "yes",
+          "access": "yes",
+          "distanceMeters": 434,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
+          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+        }
+      ]
+    },
+    {
+      "id": "293e35bc1d0d1f0f3709d38d@krakow-po-godzinach",
+      "sourceId": "muzeum-krakowa",
+      "sourceName": "Muzeum Krakowa",
+      "title": "Tabliczki florenckie – warsztaty dla rodzin z dziećmi",
+      "url": "https://muzeumkrakowa.pl/kalendarium/tabliczki-florenckie-warsztaty-dla-rodzin-z-dziecmi",
+      "start": "2027-01-16T11:00:00+01:00",
+      "end": null,
+      "venue": "Rydlówka",
+      "address": "ul. Włodzimierza Tetmajera 28, 31-352 Kraków",
+      "description": "W ramach urodzin Stanisława Wyspiańskiego zapraszamy dzieci z rodzicami na warsztaty rękodzielnicze, podczas których każdy skomponuje swoją własną tabliczkę florencką…",
+      "category": "kultura",
+      "language": "do sprawdzenia",
+      "price": "Bezpłatne",
+      "free": true,
+      "status": "confirmed",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
+      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
+      "timeUnknown": false,
+      "createdAt": "2026-12-19T14:15:22.718871+01:00",
+      "modifiedAt": "2026-12-19T14:15:22.718871+01:00",
+      "sequence": 0,
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
+      "coordinates": [
+        50.08784,
+        19.878055
+      ],
+      "parking": [
+        {
+          "id": "way/1151264578",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0874673,
+            19.8762468
+          ],
+          "fee": "no",
+          "access": "yes",
+          "distanceMeters": 135,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874673%2C19.8762468",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874673%2C19.8762468",
+          "osmUrl": "https://www.openstreetmap.org/way/1151264578"
+        },
+        {
+          "id": "way/339126109",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0870513,
+            19.8752515
+          ],
+          "fee": "no",
+          "access": "yes",
+          "distanceMeters": 218,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0870513%2C19.8752515",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0870513%2C19.8752515",
+          "osmUrl": "https://www.openstreetmap.org/way/339126109"
+        }
+      ]
+    },
+    {
+      "id": "6f0fb2192dda8a2cf41cd3e0@krakow-po-godzinach",
+      "sourceId": "muzeum-krakowa",
+      "sourceName": "Muzeum Krakowa",
+      "title": "Urodziny Stanisława Wyspiańskiego. Ucieczka z piedestału. Jak czytać Wyspiańskiego na nowo? – dyskusja panelowa i koncert zespołu Buturuga",
+      "url": "https://muzeumkrakowa.pl/kalendarium/urodziny-stanislawa-wyspianskiego-ucieczka-z-piedestalu-jak-czytac-wyspianskiego-na-nowo-dyskusja-panelowa-i-koncert-zespolu-buturuga",
+      "start": "2027-01-16T16:00:00+01:00",
+      "end": null,
+      "venue": "Rydlówka",
+      "address": "ul. Włodzimierza Tetmajera 28, 31-352 Kraków",
+      "description": "Zapraszamy na Urodziny Stanisława Wyspiańskiego pod hasłem „Ucieczka z piedestału. Jak czytać Wyspiańskiego na nowo?” Spotkanie będzie poświęcone twórczości i…",
+      "category": "kultura",
+      "language": "do sprawdzenia",
+      "price": "Bezpłatne",
+      "free": true,
+      "status": "confirmed",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
+      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
+      "timeUnknown": false,
+      "createdAt": "2026-12-19T14:15:22.718871+01:00",
+      "modifiedAt": "2026-12-19T14:15:22.718871+01:00",
+      "sequence": 0,
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
+      "coordinates": [
+        50.08784,
+        19.878055
+      ],
+      "parking": [
+        {
+          "id": "way/1151264578",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0874673,
+            19.8762468
+          ],
+          "fee": "no",
+          "access": "yes",
+          "distanceMeters": 135,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874673%2C19.8762468",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874673%2C19.8762468",
+          "osmUrl": "https://www.openstreetmap.org/way/1151264578"
+        },
+        {
+          "id": "way/339126109",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0870513,
+            19.8752515
+          ],
+          "fee": "no",
+          "access": "yes",
+          "distanceMeters": 218,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0870513%2C19.8752515",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0870513%2C19.8752515",
+          "osmUrl": "https://www.openstreetmap.org/way/339126109"
+        }
+      ]
+    },
+    {
+      "id": "dd3b30db594207b41e1676ee@krakow-po-godzinach",
+      "sourceId": "muzeum-krakowa",
+      "sourceName": "Muzeum Krakowa",
+      "title": "Ogrody Wyspiańskiego – nocne oprowadzanie po artystycznych iluminacjach w Galerii Bronowice",
+      "url": "https://muzeumkrakowa.pl/kalendarium/ogrody-wyspianskiego-nocne-oprowadzanie-po-artystycznych-iluminacjach-w-galerii-bronowice",
+      "start": "2027-01-16T20:00:00+01:00",
+      "end": null,
+      "venue": "Rydlówka, Galeria Bronowice",
+      "address": "ul. Włodzimierza Tetmajera 28, 31-352 Kraków",
+      "description": "Zapraszamy na wyjątkowe, wieczorne oprowadzanie po wystawie wielkoformatowych iluminacji „Ogrody Wyspiańskiego” w Galerii Bronowice – niezwykłej przestrzeni, w której…",
+      "category": "historia",
+      "language": "do sprawdzenia",
+      "price": "Bezpłatne",
+      "free": true,
+      "status": "confirmed",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rydl%C3%B3wka%2C+Galeria+Bronowice+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Rydl%C3%B3wka%2C+Galeria+Bronowice+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
+      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Rydl%C3%B3wka%2C+Galeria+Bronowice+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
+      "timeUnknown": false,
+      "createdAt": "2026-12-19T14:15:22.718871+01:00",
+      "modifiedAt": "2026-12-19T14:15:22.718871+01:00",
+      "sequence": 0,
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
+      "coordinates": [
+        50.08784,
+        19.878055
+      ],
+      "parking": [
+        {
+          "id": "way/1151264578",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0874673,
+            19.8762468
+          ],
+          "fee": "no",
+          "access": "yes",
+          "distanceMeters": 135,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874673%2C19.8762468",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874673%2C19.8762468",
+          "osmUrl": "https://www.openstreetmap.org/way/1151264578"
+        },
+        {
+          "id": "way/339126109",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0870513,
+            19.8752515
+          ],
+          "fee": "no",
+          "access": "yes",
+          "distanceMeters": 218,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0870513%2C19.8752515",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0870513%2C19.8752515",
+          "osmUrl": "https://www.openstreetmap.org/way/339126109"
+        }
+      ]
+    },
+    {
+      "id": "51be08f1f8705f8d1f6b73e3@krakow-po-godzinach",
+      "sourceId": "muzeum-krakowa",
+      "sourceName": "Muzeum Krakowa",
+      "title": "Szopki w mieście - spacer edukacyjny",
+      "url": "https://muzeumkrakowa.pl/kalendarium/szopki-w-miescie-spacer-edukacyjny-20",
+      "start": "2027-01-17T11:00:00+01:00",
+      "end": null,
+      "venue": "Pałac Krzysztofory",
+      "address": "Rynek Główny 35, 31-011 Kraków",
+      "description": "Prawie czterdzieści misternie wykonanych szopek krakowskich autorstwa wielokrotnie nagradzanych szopkarzy zostało rozmieszczonych w przestrzeni miasta: w szklanych…",
+      "category": "historia",
+      "language": "do sprawdzenia",
+      "price": "32 zł",
+      "free": false,
+      "status": "confirmed",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "timeUnknown": false,
+      "createdAt": "2026-12-19T14:15:22.718871+01:00",
+      "modifiedAt": "2026-12-19T14:15:22.718871+01:00",
+      "sequence": 0,
+      "checkedAt": "2026-12-19T14:15:22.718871+01:00",
+      "coordinates": [
+        50.0628889,
+        19.936369
+      ],
+      "parking": [
+        {
+          "id": "way/1565834021",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0661974,
+            19.9354564
+          ],
+          "fee": "unknown",
+          "access": "unknown",
+          "distanceMeters": 374,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0661974%2C19.9354564",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564",
+          "osmUrl": "https://www.openstreetmap.org/way/1565834021"
+        },
+        {
+          "id": "way/1396231184",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0630714,
+            19.9303023
+          ],
+          "fee": "yes",
+          "access": "yes",
+          "distanceMeters": 434,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
+          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
         }
       ]
     }

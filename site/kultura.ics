@@ -1499,7 +1499,7 @@ DESCRIPTION:Hej kolęda\, kolęda! 29 grudnia zapraszamy wszystkich do wsp
  Mapa: https://www.google.com/maps/search/?api=1&query=50.0870513%2C19.8752
  515\nDojazd: https://www.google.com/maps/dir/?api=1&destination=50.0870513
  %2C19.8752515\n\nSprawdź oznakowanie i dostępność parkingu na miejscu.
- \nDane sprawdzono: 2026-12-16T18:58:44.188757+01:00
+ \nDane sprawdzono: 2026-12-19T14:15:22.718871+01:00
 LAST-MODIFIED:20261216T175844Z
 LOCATION:Rydlówka\, ul. Włodzimierza Tetmajera 28\, 31-352 Kraków
 STATUS:CONFIRMED
@@ -1532,12 +1532,82 @@ DESCRIPTION:Zapraszamy na wyjątkowe oprowadzanie tematyczne\, podczas kt
  gle.com/maps/search/?api=1&query=50.0870513%2C19.8752515\nDojazd: https://
  www.google.com/maps/dir/?api=1&destination=50.0870513%2C19.8752515\n\nSpra
  wdź oznakowanie i dostępność parkingu na miejscu.\nDane sprawdzono: 20
- 26-12-16T18:58:44.188757+01:00
+ 26-12-19T14:15:22.718871+01:00
 LAST-MODIFIED:20261216T175844Z
 LOCATION:Rydlówka\, ul. Włodzimierza Tetmajera 28\, 31-352 Kraków
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://muzeumkrakowa.pl/kalendarium/gdzie-rodzily-sie-mity-oprowadzan
  ie-tematyczne-dla-gosci-indywidualnych
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tabliczki florenckie – warsztaty dla rodzin z dziećmi
+DTSTART:20270116T100000Z
+DTSTAMP:20261219T131522Z
+UID:293e35bc1d0d1f0f3709d38d@krakow-po-godzinach
+SEQUENCE:0
+CATEGORIES:kultura
+CREATED:20261219T131522Z
+DESCRIPTION:W ramach urodzin Stanisława Wyspiańskiego zapraszamy dzieci 
+ z rodzicami na warsztaty rękodzielnicze\, podczas których każdy skompon
+ uje swoją własną tabliczkę florencką…\n\nStrona wydarzenia: https:/
+ /muzeumkrakowa.pl/kalendarium/tabliczki-florenckie-warsztaty-dla-rodzin-z-
+ dziecmi\nMiejsce: Rydlówka\, ul. Włodzimierza Tetmajera 28\, 31-352 Krak
+ ów\nWstęp: Bezpłatne\nJęzyk: do sprawdzenia\nGoogle Maps: https://www.
+ google.com/maps/search/?api=1&query=Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Te
+ tmajera+28%2C+31-352+Krak%C3%B3w\nDojazd: https://www.google.com/maps/dir/
+ ?api=1&destination=Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-
+ 352+Krak%C3%B3w\n\nNajbliższe parkingi w bazie OSM (odległość w linii 
+ prostej):\nParking z mapy OpenStreetMap — 135 m\nMapa: https://www.googl
+ e.com/maps/search/?api=1&query=50.0874673%2C19.8762468\nDojazd: https://ww
+ w.google.com/maps/dir/?api=1&destination=50.0874673%2C19.8762468\nParking 
+ z mapy OpenStreetMap — 218 m\nMapa: https://www.google.com/maps/search/?
+ api=1&query=50.0870513%2C19.8752515\nDojazd: https://www.google.com/maps/d
+ ir/?api=1&destination=50.0870513%2C19.8752515\n\nSprawdź oznakowanie i do
+ stępność parkingu na miejscu.\nDane sprawdzono: 2026-12-19T14:15:22.718
+ 871+01:00
+LAST-MODIFIED:20261219T131522Z
+LOCATION:Rydlówka\, ul. Włodzimierza Tetmajera 28\, 31-352 Kraków
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://muzeumkrakowa.pl/kalendarium/tabliczki-florenckie-warsztaty-dl
+ a-rodzin-z-dziecmi
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Urodziny Stanisława Wyspiańskiego. Ucieczka z piedestału. Jak c
+ zytać Wyspiańskiego na nowo? – dyskusja panelowa i koncert zespołu Bu
+ turuga
+DTSTART:20270116T150000Z
+DTSTAMP:20261219T131522Z
+UID:6f0fb2192dda8a2cf41cd3e0@krakow-po-godzinach
+SEQUENCE:0
+CATEGORIES:kultura
+CREATED:20261219T131522Z
+DESCRIPTION:Zapraszamy na Urodziny Stanisława Wyspiańskiego pod hasłem 
+ „Ucieczka z piedestału. Jak czytać Wyspiańskiego na nowo?” Spotkani
+ e będzie poświęcone twórczości i…\n\nStrona wydarzenia: https://muz
+ eumkrakowa.pl/kalendarium/urodziny-stanislawa-wyspianskiego-ucieczka-z-pie
+ destalu-jak-czytac-wyspianskiego-na-nowo-dyskusja-panelowa-i-koncert-zespo
+ lu-buturuga\nMiejsce: Rydlówka\, ul. Włodzimierza Tetmajera 28\, 31-352 
+ Kraków\nWstęp: Bezpłatne\nJęzyk: do sprawdzenia\nGoogle Maps: https://
+ www.google.com/maps/search/?api=1&query=Rydl%C3%B3wka+ul.+W%C5%82odzimierz
+ a+Tetmajera+28%2C+31-352+Krak%C3%B3w\nDojazd: https://www.google.com/maps/
+ dir/?api=1&destination=Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C
+ +31-352+Krak%C3%B3w\n\nNajbliższe parkingi w bazie OSM (odległość w li
+ nii prostej):\nParking z mapy OpenStreetMap — 135 m\nMapa: https://www.g
+ oogle.com/maps/search/?api=1&query=50.0874673%2C19.8762468\nDojazd: https:
+ //www.google.com/maps/dir/?api=1&destination=50.0874673%2C19.8762468\nPark
+ ing z mapy OpenStreetMap — 218 m\nMapa: https://www.google.com/maps/sear
+ ch/?api=1&query=50.0870513%2C19.8752515\nDojazd: https://www.google.com/ma
+ ps/dir/?api=1&destination=50.0870513%2C19.8752515\n\nSprawdź oznakowanie 
+ i dostępność parkingu na miejscu.\nDane sprawdzono: 2026-12-19T14:15:22
+ .718871+01:00
+LAST-MODIFIED:20261219T131522Z
+LOCATION:Rydlówka\, ul. Włodzimierza Tetmajera 28\, 31-352 Kraków
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://muzeumkrakowa.pl/kalendarium/urodziny-stanislawa-wyspianskiego
+ -ucieczka-z-piedestalu-jak-czytac-wyspianskiego-na-nowo-dyskusja-panelowa-
+ i-koncert-zespolu-buturuga
 END:VEVENT
 END:VCALENDAR
