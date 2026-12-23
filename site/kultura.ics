@@ -1478,29 +1478,29 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pochód kolędniczy
 DTSTART:20261229T133000Z
-DTSTAMP:20261216T175844Z
+DTSTAMP:20261223T145449Z
 UID:eb60fdd5e80f56a7ef2b9ceb@krakow-po-godzinach
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:kultura
 CREATED:20261216T175844Z
-DESCRIPTION:Hej kolęda\, kolęda! 29 grudnia zapraszamy wszystkich do wsp
- ólnego kolędowania. Rozpoczniemy o godzinie 14:30 z Rydlówki wyruszy Po
- chód Kolędniczy na Rynek Główny. Barwny…\n\nStrona wydarzenia: https
- ://muzeumkrakowa.pl/kalendarium/pochod-koledniczy\nMiejsce: Rydlówka\, ul
- . Włodzimierza Tetmajera 28\, 31-352 Kraków\nWstęp: Bezpłatne\nJęzyk:
-  do sprawdzenia\nGoogle Maps: https://www.google.com/maps/search/?api=1&qu
- ery=Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w
- \nDojazd: https://www.google.com/maps/dir/?api=1&destination=Rydl%C3%B3wka
- +ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w\n\nNajbliższe p
- arkingi w bazie OSM (odległość w linii prostej):\nParking z mapy OpenSt
- reetMap — 135 m\nMapa: https://www.google.com/maps/search/?api=1&query=5
- 0.0874673%2C19.8762468\nDojazd: https://www.google.com/maps/dir/?api=1&des
- tination=50.0874673%2C19.8762468\nParking z mapy OpenStreetMap — 218 m\n
- Mapa: https://www.google.com/maps/search/?api=1&query=50.0870513%2C19.8752
- 515\nDojazd: https://www.google.com/maps/dir/?api=1&destination=50.0870513
- %2C19.8752515\n\nSprawdź oznakowanie i dostępność parkingu na miejscu.
- \nDane sprawdzono: 2026-12-19T14:15:22.718871+01:00
-LAST-MODIFIED:20261216T175844Z
+DESCRIPTION:Hej\, kolęda\, kolęda! 29 grudnia zapraszamy wszystkich do w
+ spólnego kolędowania. Rozpoczniemy o godzinie 14:30 – z Rydlówki wyru
+ szy Pochód Kolędniczy na Rynek Główny…\n\nStrona wydarzenia: https:/
+ /muzeumkrakowa.pl/kalendarium/pochod-koledniczy\nMiejsce: Rydlówka\, ul. 
+ Włodzimierza Tetmajera 28\, 31-352 Kraków\nWstęp: Bezpłatne\nJęzyk: d
+ o sprawdzenia\nGoogle Maps: https://www.google.com/maps/search/?api=1&quer
+ y=Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w\n
+ Dojazd: https://www.google.com/maps/dir/?api=1&destination=Rydl%C3%B3wka+u
+ l.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w\n\nNajbliższe par
+ kingi w bazie OSM (odległość w linii prostej):\nParking z mapy OpenStre
+ etMap — 135 m\nMapa: https://www.google.com/maps/search/?api=1&query=50.
+ 0874673%2C19.8762468\nDojazd: https://www.google.com/maps/dir/?api=1&desti
+ nation=50.0874673%2C19.8762468\nParking z mapy OpenStreetMap — 218 m\nMa
+ pa: https://www.google.com/maps/search/?api=1&query=50.0870513%2C19.875251
+ 5\nDojazd: https://www.google.com/maps/dir/?api=1&destination=50.0870513%2
+ C19.8752515\n\nSprawdź oznakowanie i dostępność parkingu na miejscu.\n
+ Dane sprawdzono: 2026-12-23T15:54:49.073546+01:00
+LAST-MODIFIED:20261223T145449Z
 LOCATION:Rydlówka\, ul. Włodzimierza Tetmajera 28\, 31-352 Kraków
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1532,7 +1532,7 @@ DESCRIPTION:Zapraszamy na wyjątkowe oprowadzanie tematyczne\, podczas kt
  gle.com/maps/search/?api=1&query=50.0870513%2C19.8752515\nDojazd: https://
  www.google.com/maps/dir/?api=1&destination=50.0870513%2C19.8752515\n\nSpra
  wdź oznakowanie i dostępność parkingu na miejscu.\nDane sprawdzono: 20
- 26-12-19T14:15:22.718871+01:00
+ 26-12-23T15:54:49.073546+01:00
 LAST-MODIFIED:20261216T175844Z
 LOCATION:Rydlówka\, ul. Włodzimierza Tetmajera 28\, 31-352 Kraków
 STATUS:CONFIRMED
@@ -1564,8 +1564,8 @@ DESCRIPTION:W ramach urodzin Stanisława Wyspiańskiego zapraszamy dzieci
  z mapy OpenStreetMap — 218 m\nMapa: https://www.google.com/maps/search/?
  api=1&query=50.0870513%2C19.8752515\nDojazd: https://www.google.com/maps/d
  ir/?api=1&destination=50.0870513%2C19.8752515\n\nSprawdź oznakowanie i do
- stępność parkingu na miejscu.\nDane sprawdzono: 2026-12-19T14:15:22.718
- 871+01:00
+ stępność parkingu na miejscu.\nDane sprawdzono: 2026-12-23T15:54:49.073
+ 546+01:00
 LAST-MODIFIED:20261219T131522Z
 LOCATION:Rydlówka\, ul. Włodzimierza Tetmajera 28\, 31-352 Kraków
 STATUS:CONFIRMED
@@ -1600,8 +1600,8 @@ DESCRIPTION:Zapraszamy na Urodziny Stanisława Wyspiańskiego pod hasłem
  ing z mapy OpenStreetMap — 218 m\nMapa: https://www.google.com/maps/sear
  ch/?api=1&query=50.0870513%2C19.8752515\nDojazd: https://www.google.com/ma
  ps/dir/?api=1&destination=50.0870513%2C19.8752515\n\nSprawdź oznakowanie 
- i dostępność parkingu na miejscu.\nDane sprawdzono: 2026-12-19T14:15:22
- .718871+01:00
+ i dostępność parkingu na miejscu.\nDane sprawdzono: 2026-12-23T15:54:49
+ .073546+01:00
 LAST-MODIFIED:20261219T131522Z
 LOCATION:Rydlówka\, ul. Włodzimierza Tetmajera 28\, 31-352 Kraków
 STATUS:CONFIRMED
@@ -1609,5 +1609,238 @@ TRANSP:TRANSPARENT
 URL:https://muzeumkrakowa.pl/kalendarium/urodziny-stanislawa-wyspianskiego
  -ucieczka-z-piedestalu-jak-czytac-wyspianskiego-na-nowo-dyskusja-panelowa-
  i-koncert-zespolu-buturuga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spotkania z szopkarzami mistrzami
+DTSTART:20270115T090000Z
+DTSTAMP:20261223T145449Z
+UID:03c6d2d6c33c2c98c3bcc702@krakow-po-godzinach
+SEQUENCE:0
+CATEGORIES:kultura
+CREATED:20261223T145449Z
+DESCRIPTION:W trakcie trwania pokonkursowej wystawy szopek krakowskich w p
+ rzestrzeni wystawienniczej będą odbywały się spotkania z mistrzami szo
+ pkarstwa. Spotkania te będą stanowić…\n\nStrona wydarzenia: https://m
+ uzeumkrakowa.pl/kalendarium/spotkania-z-szopkarzami-mistrzami\nMiejsce: Pa
+ łac Krzysztofory\, Rynek Główny 35\, 31-011 Kraków\nWstęp: Sprawdź u
+  organizatora\nJęzyk: do sprawdzenia\nGoogle Maps: https://www.google.com
+ /maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+3
+ 5%2C+31-011+Krak%C3%B3w\nDojazd: https://www.google.com/maps/dir/?api=1&de
+ stination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak
+ %C3%B3w\n\nNajbliższe parkingi w bazie OSM (odległość w linii prostej)
+ :\nParking z mapy OpenStreetMap — 374 m\nMapa: https://www.google.com/ma
+ ps/search/?api=1&query=50.0661974%2C19.9354564\nDojazd: https://www.google
+ .com/maps/dir/?api=1&destination=50.0661974%2C19.9354564\nParking z mapy O
+ penStreetMap — 434 m\nMapa: https://www.google.com/maps/search/?api=1&qu
+ ery=50.0630714%2C19.9303023\nDojazd: https://www.google.com/maps/dir/?api=
+ 1&destination=50.0630714%2C19.9303023\n\nSprawdź oznakowanie i dostępno
+ ść parkingu na miejscu.\nDane sprawdzono: 2026-12-23T15:54:49.073546+01:
+ 00
+LAST-MODIFIED:20261223T145449Z
+LOCATION:Pałac Krzysztofory\, Rynek Główny 35\, 31-011 Kraków
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://muzeumkrakowa.pl/kalendarium/spotkania-z-szopkarzami-mistrzami
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spotkania z szopkarzami mistrzami
+DTSTART:20270116T090000Z
+DTSTAMP:20261223T145449Z
+UID:9559cb5e1506ab584fc77699@krakow-po-godzinach
+SEQUENCE:0
+CATEGORIES:kultura
+CREATED:20261223T145449Z
+DESCRIPTION:W trakcie trwania pokonkursowej wystawy szopek krakowskich w p
+ rzestrzeni wystawienniczej będą odbywały się spotkania z mistrzami szo
+ pkarstwa. Spotkania te będą stanowić…\n\nStrona wydarzenia: https://m
+ uzeumkrakowa.pl/kalendarium/spotkania-z-szopkarzami-mistrzami-1\nMiejsce: 
+ Pałac Krzysztofory\, Rynek Główny 35\, 31-011 Kraków\nWstęp: Sprawdź
+  u organizatora\nJęzyk: do sprawdzenia\nGoogle Maps: https://www.google.c
+ om/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny
+ +35%2C+31-011+Krak%C3%B3w\nDojazd: https://www.google.com/maps/dir/?api=1&
+ destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Kr
+ ak%C3%B3w\n\nNajbliższe parkingi w bazie OSM (odległość w linii proste
+ j):\nParking z mapy OpenStreetMap — 374 m\nMapa: https://www.google.com/
+ maps/search/?api=1&query=50.0661974%2C19.9354564\nDojazd: https://www.goog
+ le.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564\nParking z mapy
+  OpenStreetMap — 434 m\nMapa: https://www.google.com/maps/search/?api=1&
+ query=50.0630714%2C19.9303023\nDojazd: https://www.google.com/maps/dir/?ap
+ i=1&destination=50.0630714%2C19.9303023\n\nSprawdź oznakowanie i dostępn
+ ość parkingu na miejscu.\nDane sprawdzono: 2026-12-23T15:54:49.073546+01
+ :00
+LAST-MODIFIED:20261223T145449Z
+LOCATION:Pałac Krzysztofory\, Rynek Główny 35\, 31-011 Kraków
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://muzeumkrakowa.pl/kalendarium/spotkania-z-szopkarzami-mistrzami
+ -1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Krakowski Babski Comber 2027: Próby Orkiestry Combrowej
+DTSTART:20270116T090000Z
+DTSTAMP:20261223T145449Z
+UID:f6583558fd51f3682ebe2e47@krakow-po-godzinach
+SEQUENCE:0
+CATEGORIES:kultura
+CREATED:20261223T145449Z
+DESCRIPTION:Próby odbywają się w formie warsztatów krakowskich melodii
+  combrowych z krakowiakami na czele oraz grania do tańca z uważnością 
+ na tancerzy i śpiewaków. To dzięki takim…\n\nStrona wydarzenia: https
+ ://muzeumkrakowa.pl/kalendarium/krakowski-babski-comber-2027-proby-orkiest
+ ry-combrowej\nMiejsce: Pałac Krzysztofory\, Rynek Główny 35\, 31-011 Kr
+ aków\nWstęp: Bezpłatne\nJęzyk: do sprawdzenia\nGoogle Maps: https://ww
+ w.google.com/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%8
+ 2%C3%B3wny+35%2C+31-011+Krak%C3%B3w\nDojazd: https://www.google.com/maps/d
+ ir/?api=1&destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C
+ +31-011+Krak%C3%B3w\n\nNajbliższe parkingi w bazie OSM (odległość w li
+ nii prostej):\nParking z mapy OpenStreetMap — 374 m\nMapa: https://www.g
+ oogle.com/maps/search/?api=1&query=50.0661974%2C19.9354564\nDojazd: https:
+ //www.google.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564\nPark
+ ing z mapy OpenStreetMap — 434 m\nMapa: https://www.google.com/maps/sear
+ ch/?api=1&query=50.0630714%2C19.9303023\nDojazd: https://www.google.com/ma
+ ps/dir/?api=1&destination=50.0630714%2C19.9303023\n\nSprawdź oznakowanie 
+ i dostępność parkingu na miejscu.\nDane sprawdzono: 2026-12-23T15:54:49
+ .073546+01:00
+LAST-MODIFIED:20261223T145449Z
+LOCATION:Pałac Krzysztofory\, Rynek Główny 35\, 31-011 Kraków
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://muzeumkrakowa.pl/kalendarium/krakowski-babski-comber-2027-prob
+ y-orkiestry-combrowej
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Krakowski Babski Comber 2027: Krakowskie pieśni i tańce combrowe
+DTSTART:20270118T170000Z
+DTSTAMP:20261223T145449Z
+UID:91cd6f6bfc8645e5694b0817@krakow-po-godzinach
+SEQUENCE:0
+CATEGORIES:kultura
+CREATED:20261223T145449Z
+DESCRIPTION:Od kilku lat w ramach warsztatów towarzyszących Krakowskiemu
+  Babskiemu Combrowi staramy się sprawić\, aby treści dawnych pieśni i 
+ ruchów tanecznych mogły znów stać się…\n\nStrona wydarzenia: https:
+ //muzeumkrakowa.pl/kalendarium/krakowski-babski-comber-2027-krakowskie-pie
+ sni-i-tance-combrowe\nMiejsce: Pałac Krzysztofory\, Rynek Główny 35\, 3
+ 1-011 Kraków\nWstęp: 30 zł\nJęzyk: do sprawdzenia\nGoogle Maps: https:
+ //www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%
+ C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w\nDojazd: https://www.google.com/ma
+ ps/dir/?api=1&destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+3
+ 5%2C+31-011+Krak%C3%B3w\n\nNajbliższe parkingi w bazie OSM (odległość 
+ w linii prostej):\nParking z mapy OpenStreetMap — 374 m\nMapa: https://w
+ ww.google.com/maps/search/?api=1&query=50.0661974%2C19.9354564\nDojazd: ht
+ tps://www.google.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564\n
+ Parking z mapy OpenStreetMap — 434 m\nMapa: https://www.google.com/maps/
+ search/?api=1&query=50.0630714%2C19.9303023\nDojazd: https://www.google.co
+ m/maps/dir/?api=1&destination=50.0630714%2C19.9303023\n\nSprawdź oznakowa
+ nie i dostępność parkingu na miejscu.\nDane sprawdzono: 2026-12-23T15:5
+ 4:49.073546+01:00
+LAST-MODIFIED:20261223T145449Z
+LOCATION:Pałac Krzysztofory\, Rynek Główny 35\, 31-011 Kraków
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://muzeumkrakowa.pl/kalendarium/krakowski-babski-comber-2027-krak
+ owskie-piesni-i-tance-combrowe
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Drążenie miasta: Kraków Jagiellonów i muzyczna Europa. Twórcz
+ ość Mikołaja z Radomia w pierwszej połowie XV wieku
+DTSTART:20270119T163000Z
+DTSTAMP:20261223T145449Z
+UID:570e2d27c8f91e2a540e4a4d@krakow-po-godzinach
+SEQUENCE:0
+CATEGORIES:kultura
+CREATED:20261223T145449Z
+DESCRIPTION:W trakcie tegorocznego święta Rynku Podziemnego skupimy się
+  na północy – czwartej ze stron świata prezentowanych w ramach naszeg
+ o cyklu. Zjawiska omawiane w poprzednich…\n\nStrona wydarzenia: https://
+ muzeumkrakowa.pl/kalendarium/drazenie-miasta-krakow-jagiellonow-i-muzyczna
+ -europa-tworczosc-mikolaja-z-radomia-w-pierwszej-polowie-xv-wieku\nMiejsce
+ : Rynek Podziemny\, Rynek Główny 1\, 31-042 Kraków\nWstęp: Bezpłatne
+ \nJęzyk: do sprawdzenia\nGoogle Maps: https://www.google.com/maps/search/
+ ?api=1&query=Rynek+Podziemny+Rynek+G%C5%82%C3%B3wny+1%2C+31-042+Krak%C3%B3
+ w\nDojazd: https://www.google.com/maps/dir/?api=1&destination=Rynek+Podzie
+ mny+Rynek+G%C5%82%C3%B3wny+1%2C+31-042+Krak%C3%B3w\n\nNajbliższe parkingi
+  w bazie OSM (odległość w linii prostej):\nParking franciszkanów — 3
+ 51 m\nMapa: https://www.google.com/maps/search/?api=1&query=50.0583338%2C1
+ 9.9361478\nDojazd: https://www.google.com/maps/dir/?api=1&destination=50.0
+ 583338%2C19.9361478\nParking z mapy OpenStreetMap — 471 m\nMapa: https:/
+ /www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023\nDojazd: 
+ https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023
+ \n\nSprawdź oznakowanie i dostępność parkingu na miejscu.\nDane sprawd
+ zono: 2026-12-23T15:54:49.073546+01:00
+LAST-MODIFIED:20261223T145449Z
+LOCATION:Rynek Podziemny\, Rynek Główny 1\, 31-042 Kraków
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://muzeumkrakowa.pl/kalendarium/drazenie-miasta-krakow-jagiellono
+ w-i-muzyczna-europa-tworczosc-mikolaja-z-radomia-w-pierwszej-polowie-xv-wi
+ eku
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spotkania z szopkarzami mistrzami
+DTSTART:20270121T090000Z
+DTSTAMP:20261223T145449Z
+UID:ba0bab74187bfea3ec02306e@krakow-po-godzinach
+SEQUENCE:0
+CATEGORIES:kultura
+CREATED:20261223T145449Z
+DESCRIPTION:W trakcie trwania pokonkursowej wystawy szopek krakowskich w p
+ rzestrzeni wystawienniczej będą odbywały się spotkania z mistrzami szo
+ pkarstwa. Spotkania te będą stanowić…\n\nStrona wydarzenia: https://m
+ uzeumkrakowa.pl/kalendarium/spotkania-z-szopkarzami-mistrzami-2\nMiejsce: 
+ Pałac Krzysztofory\, Rynek Główny 35\, 31-011 Kraków\nWstęp: Sprawdź
+  u organizatora\nJęzyk: do sprawdzenia\nGoogle Maps: https://www.google.c
+ om/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny
+ +35%2C+31-011+Krak%C3%B3w\nDojazd: https://www.google.com/maps/dir/?api=1&
+ destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Kr
+ ak%C3%B3w\n\nNajbliższe parkingi w bazie OSM (odległość w linii proste
+ j):\nParking z mapy OpenStreetMap — 374 m\nMapa: https://www.google.com/
+ maps/search/?api=1&query=50.0661974%2C19.9354564\nDojazd: https://www.goog
+ le.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564\nParking z mapy
+  OpenStreetMap — 434 m\nMapa: https://www.google.com/maps/search/?api=1&
+ query=50.0630714%2C19.9303023\nDojazd: https://www.google.com/maps/dir/?ap
+ i=1&destination=50.0630714%2C19.9303023\n\nSprawdź oznakowanie i dostępn
+ ość parkingu na miejscu.\nDane sprawdzono: 2026-12-23T15:54:49.073546+01
+ :00
+LAST-MODIFIED:20261223T145449Z
+LOCATION:Pałac Krzysztofory\, Rynek Główny 35\, 31-011 Kraków
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://muzeumkrakowa.pl/kalendarium/spotkania-z-szopkarzami-mistrzami
+ -2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gdzie rodziły się mity – oprowadzanie tematyczne dla gości in
+ dywidualnych
+DTSTART:20270121T160000Z
+DTSTAMP:20261223T145449Z
+UID:63624d584b310a8dc141b6ab@krakow-po-godzinach
+SEQUENCE:0
+CATEGORIES:kultura
+CREATED:20261223T145449Z
+DESCRIPTION:Zapraszamy na wyjątkowe oprowadzanie tematyczne\, podczas kt
+ órego uczestnicy zanurzą się w świat Stanisława Wyspiańskiego. Głó
+ wnym\, choć nie jedynym\, bohaterem spotkania…\n\nStrona wydarzenia: ht
+ tps://muzeumkrakowa.pl/kalendarium/gdzie-rodzily-sie-mity-oprowadzanie-tem
+ atyczne-dla-gosci-indywidualnych-1\nMiejsce: Rydlówka\, ul. Włodzimierza
+  Tetmajera 28\, 31-352 Kraków\nWstęp: 30 zł\nJęzyk: do sprawdzenia\nGo
+ ogle Maps: https://www.google.com/maps/search/?api=1&query=Rydl%C3%B3wka+u
+ l.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w\nDojazd: https://w
+ ww.google.com/maps/dir/?api=1&destination=Rydl%C3%B3wka+ul.+W%C5%82odzimie
+ rza+Tetmajera+28%2C+31-352+Krak%C3%B3w\n\nNajbliższe parkingi w bazie OSM
+  (odległość w linii prostej):\nParking z mapy OpenStreetMap — 135 m\n
+ Mapa: https://www.google.com/maps/search/?api=1&query=50.0874673%2C19.8762
+ 468\nDojazd: https://www.google.com/maps/dir/?api=1&destination=50.0874673
+ %2C19.8762468\nParking z mapy OpenStreetMap — 218 m\nMapa: https://www.g
+ oogle.com/maps/search/?api=1&query=50.0870513%2C19.8752515\nDojazd: https:
+ //www.google.com/maps/dir/?api=1&destination=50.0870513%2C19.8752515\n\nSp
+ rawdź oznakowanie i dostępność parkingu na miejscu.\nDane sprawdzono: 
+ 2026-12-23T15:54:49.073546+01:00
+LAST-MODIFIED:20261223T145449Z
+LOCATION:Rydlówka\, ul. Włodzimierza Tetmajera 28\, 31-352 Kraków
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://muzeumkrakowa.pl/kalendarium/gdzie-rodzily-sie-mity-oprowadzan
+ ie-tematyczne-dla-gosci-indywidualnych-1
 END:VEVENT
 END:VCALENDAR

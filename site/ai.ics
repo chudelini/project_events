@@ -101,4 +101,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://sii.pl/wydarzenia/pie-ai-w-krakowie/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AI x Voices #4
+DTSTART:20270121T170000Z
+DTEND:20270121T203000Z
+DTSTAMP:20261223T145449Z
+UID:12d0231ed1ce4b16f8d84cea@krakow-po-godzinach
+SEQUENCE:0
+CATEGORIES:ai
+CREATED:20261223T145449Z
+DESCRIPTION:Comiesięczna konferencja o AI w Krakowie. Wiedza\, ludzie i d
+ obra zabawa. Wstęp bezpłatny.\n\nStrona wydarzenia: https://aixv.ai/edyc
+ je/4\nMiejsce: Hevre\, Meiselsa 18\, Kraków\nWstęp: Bezpłatne\nJęzyk: 
+ en\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=Hevre+Mei
+ selsa+18%2C+Krak%C3%B3w\nDojazd: https://www.google.com/maps/dir/?api=1&de
+ stination=Hevre+Meiselsa+18%2C+Krak%C3%B3w\n\nNajbliższe parkingi w bazie
+  OSM (odległość w linii prostej):\nParking z mapy OpenStreetMap — 116
+  m\nMapa: https://www.google.com/maps/search/?api=1&query=50.0521916%2C19.
+ 9433769\nDojazd: https://www.google.com/maps/dir/?api=1&destination=50.052
+ 1916%2C19.9433769\nParking z mapy OpenStreetMap — 123 m\nMapa: https://w
+ ww.google.com/maps/search/?api=1&query=50.0522294%2C19.9429144\nDojazd: ht
+ tps://www.google.com/maps/dir/?api=1&destination=50.0522294%2C19.9429144\n
+ \nSprawdź oznakowanie i dostępność parkingu na miejscu.\nDane sprawdzo
+ no: 2026-12-23T15:54:49.073546+01:00
+LAST-MODIFIED:20261223T145449Z
+LOCATION:Hevre\, Meiselsa 18\, Kraków
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://aixv.ai/edycje/4
+END:VEVENT
 END:VCALENDAR
