@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-10-28T15:05:41.685491+01:00",
+  "checkedAt": "2026-12-26T15:15:35.744361+01:00",
   "lots": [
     {
       "id": "node/2135053508",
@@ -9,6 +9,16 @@
         19.9274049
       ],
       "fee": "yes",
+      "access": "yes"
+    },
+    {
+      "id": "way/25130426",
+      "name": "Parking z mapy OpenStreetMap",
+      "coordinates": [
+        50.0564481,
+        19.9282565
+      ],
+      "fee": "Mo-Sa 10:00-20:00",
       "access": "yes"
     },
     {
@@ -145,8 +155,8 @@
       "id": "way/1151264578",
       "name": "Parking z mapy OpenStreetMap",
       "coordinates": [
-        50.0874673,
-        19.8762468
+        50.0874457,
+        19.876123
       ],
       "fee": "no",
       "access": "yes"
@@ -272,6 +282,16 @@
       "access": "unknown"
     },
     {
+      "id": "way/1546132131",
+      "name": "Parking z mapy OpenStreetMap",
+      "coordinates": [
+        50.0563907,
+        19.9284683
+      ],
+      "fee": "Mo-Sa 10:00-20:00",
+      "access": "yes"
+    },
+    {
       "id": "way/1565834021",
       "name": "Parking z mapy OpenStreetMap",
       "coordinates": [
@@ -280,7 +300,17 @@
       ],
       "fee": "unknown",
       "access": "unknown"
+    },
+    {
+      "id": "way/1580652955",
+      "name": "Parking z mapy OpenStreetMap",
+      "coordinates": [
+        50.0635736,
+        19.9421586
+      ],
+      "fee": "yes",
+      "access": "unknown"
     }
   ],
-  "warning": "Nie udało się odświeżyć parkingów; pokazujemy ostatnią dostępną bazę."
+  "warning": null
 }

@@ -1,9 +1,9 @@
 {
   "title": "Kraków po godzinach",
-  "generatedAt": "2026-12-23T15:54:49.073546+01:00",
+  "generatedAt": "2026-12-26T15:12:22.735811+01:00",
   "windowDays": 30,
-  "from": "2026-12-23",
-  "until": "2027-01-22",
+  "from": "2026-12-26",
+  "until": "2027-01-25",
   "siteUrl": "https://chudelini.github.io/project_events/",
   "sources": [
     {
@@ -12,8 +12,8 @@
       "url": "https://muzeumkrakowa.pl/kalendarium",
       "parser": "museum",
       "status": "ok",
-      "count": 28,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00"
+      "count": 33,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00"
     },
     {
       "id": "archeologiczne",
@@ -22,7 +22,7 @@
       "parser": "tribe",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00"
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00"
     },
     {
       "id": "aixv",
@@ -32,7 +32,7 @@
       "category": "ai",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00"
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00"
     },
     {
       "id": "nck",
@@ -41,7 +41,7 @@
       "parser": "nck",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00"
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00"
     },
     {
       "id": "sii",
@@ -51,71 +51,12 @@
       "category": "ai",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00"
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00"
     }
   ],
-  "parkingCheckedAt": "2026-10-28T15:05:41.685491+01:00",
-  "parkingWarning": "Nie udało się odświeżyć parkingów; pokazujemy ostatnią dostępną bazę.",
+  "parkingCheckedAt": "2026-12-26T15:15:35.744361+01:00",
+  "parkingWarning": null,
   "events": [
-    {
-      "id": "93676ba8547548a2edcc572f@krakow-po-godzinach",
-      "sourceId": "muzeum-krakowa",
-      "sourceName": "Muzeum Krakowa",
-      "title": "Szopki w mieście - spacer edukacyjny",
-      "url": "https://muzeumkrakowa.pl/kalendarium/szopki-w-miescie-spacer-edukacyjny-14",
-      "start": "2026-12-26T11:00:00+01:00",
-      "end": null,
-      "venue": "Pałac Krzysztofory",
-      "address": "Rynek Główny 35, 31-011 Kraków",
-      "description": "Prawie czterdzieści misternie wykonanych szopek krakowskich autorstwa wielokrotnie nagradzanych szopkarzy zostało rozmieszczonych w przestrzeni miasta: w szklanych…",
-      "category": "historia",
-      "language": "do sprawdzenia",
-      "price": "32 zł",
-      "free": false,
-      "status": "confirmed",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
-      "timeUnknown": false,
-      "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
-      "coordinates": [
-        50.0628889,
-        19.936369
-      ],
-      "parking": [
-        {
-          "id": "way/1565834021",
-          "name": "Parking z mapy OpenStreetMap",
-          "coordinates": [
-            50.0661974,
-            19.9354564
-          ],
-          "fee": "unknown",
-          "access": "unknown",
-          "distanceMeters": 374,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0661974%2C19.9354564",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564",
-          "osmUrl": "https://www.openstreetmap.org/way/1565834021"
-        },
-        {
-          "id": "way/1396231184",
-          "name": "Parking z mapy OpenStreetMap",
-          "coordinates": [
-            50.0630714,
-            19.9303023
-          ],
-          "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
-        }
-      ]
-    },
     {
       "id": "c014335e77f9d9371da9d3ac@krakow-po-godzinach",
       "sourceId": "muzeum-krakowa",
@@ -137,9 +78,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -160,18 +101,18 @@
           "osmUrl": "https://www.openstreetmap.org/way/1565834021"
         },
         {
-          "id": "way/1396231184",
+          "id": "way/1580652955",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0635736,
+            19.9421586
           ],
           "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
         }
       ]
     },
@@ -198,7 +139,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0462364,
         19.9541481
@@ -255,9 +196,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-23T15:54:49.073546+01:00",
-      "sequence": 1,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 2,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.08784,
         19.878055
@@ -267,14 +208,14 @@
           "id": "way/1151264578",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0874673,
-            19.8762468
+            50.0874457,
+            19.876123
           ],
           "fee": "no",
           "access": "yes",
-          "distanceMeters": 135,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874673%2C19.8762468",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874673%2C19.8762468",
+          "distanceMeters": 145,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874457%2C19.876123",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874457%2C19.876123",
           "osmUrl": "https://www.openstreetmap.org/way/1151264578"
         },
         {
@@ -316,7 +257,7 @@
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
       "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0427035,
         19.9606756
@@ -373,9 +314,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -396,18 +337,18 @@
           "osmUrl": "https://www.openstreetmap.org/way/1565834021"
         },
         {
-          "id": "way/1396231184",
+          "id": "way/1580652955",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0635736,
+            19.9421586
           ],
           "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
         }
       ]
     },
@@ -432,9 +373,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -455,18 +396,18 @@
           "osmUrl": "https://www.openstreetmap.org/way/1565834021"
         },
         {
-          "id": "way/1396231184",
+          "id": "way/1580652955",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0635736,
+            19.9421586
           ],
           "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
         }
       ]
     },
@@ -493,7 +434,7 @@
       "createdAt": "2026-12-19T14:15:22.718871+01:00",
       "modifiedAt": "2026-12-19T14:15:22.718871+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0427035,
         19.9606756
@@ -550,9 +491,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -573,18 +514,18 @@
           "osmUrl": "https://www.openstreetmap.org/way/1565834021"
         },
         {
-          "id": "way/1396231184",
+          "id": "way/1580652955",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0635736,
+            19.9421586
           ],
           "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
         }
       ]
     },
@@ -611,7 +552,7 @@
       "createdAt": "2026-12-19T14:15:22.718871+01:00",
       "modifiedAt": "2026-12-19T14:15:22.718871+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0427035,
         19.9606756
@@ -668,9 +609,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -691,18 +632,18 @@
           "osmUrl": "https://www.openstreetmap.org/way/1565834021"
         },
         {
-          "id": "way/1396231184",
+          "id": "way/1580652955",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0635736,
+            19.9421586
           ],
           "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
         }
       ]
     },
@@ -727,9 +668,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-23T15:54:49.073546+01:00",
-      "modifiedAt": "2026-12-23T15:54:49.073546+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -750,18 +691,18 @@
           "osmUrl": "https://www.openstreetmap.org/way/1565834021"
         },
         {
-          "id": "way/1396231184",
+          "id": "way/1580652955",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0635736,
+            19.9421586
           ],
           "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
         }
       ]
     },
@@ -786,41 +727,41 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Kossak%C3%B3wka%2C+Pa%C5%82ac+Krzysztofory+pl.+Juliusza+Kossaka+4%2C+31-106+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0567547,
         19.9273749
       ],
       "parking": [
         {
-          "id": "way/234010338",
-          "name": "Parking franciszkanów",
-          "coordinates": [
-            50.0583338,
-            19.9361478
-          ],
-          "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 650,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0583338%2C19.9361478",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0583338%2C19.9361478",
-          "osmUrl": "https://www.openstreetmap.org/way/234010338"
-        },
-        {
-          "id": "way/1396231184",
+          "id": "way/25130426",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0564481,
+            19.9282565
           ],
-          "fee": "yes",
+          "fee": "Mo-Sa 10:00-20:00",
           "access": "yes",
-          "distanceMeters": 733,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "distanceMeters": 72,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0564481%2C19.9282565",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0564481%2C19.9282565",
+          "osmUrl": "https://www.openstreetmap.org/way/25130426"
+        },
+        {
+          "id": "way/1546132131",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0563907,
+            19.9284683
+          ],
+          "fee": "Mo-Sa 10:00-20:00",
+          "access": "yes",
+          "distanceMeters": 88,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0563907%2C19.9284683",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0563907%2C19.9284683",
+          "osmUrl": "https://www.openstreetmap.org/way/1546132131"
         }
       ]
     },
@@ -845,9 +786,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-16T18:58:44.188757+01:00",
-      "modifiedAt": "2026-12-16T18:58:44.188757+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.08784,
         19.878055
@@ -857,14 +798,14 @@
           "id": "way/1151264578",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0874673,
-            19.8762468
+            50.0874457,
+            19.876123
           ],
           "fee": "no",
           "access": "yes",
-          "distanceMeters": 135,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874673%2C19.8762468",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874673%2C19.8762468",
+          "distanceMeters": 145,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874457%2C19.876123",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874457%2C19.876123",
           "osmUrl": "https://www.openstreetmap.org/way/1151264578"
         },
         {
@@ -904,9 +845,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-23T15:54:49.073546+01:00",
-      "modifiedAt": "2026-12-23T15:54:49.073546+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -927,18 +868,18 @@
           "osmUrl": "https://www.openstreetmap.org/way/1565834021"
         },
         {
-          "id": "way/1396231184",
+          "id": "way/1580652955",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0635736,
+            19.9421586
           ],
           "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
         }
       ]
     },
@@ -963,9 +904,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-23T15:54:49.073546+01:00",
-      "modifiedAt": "2026-12-23T15:54:49.073546+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -986,18 +927,18 @@
           "osmUrl": "https://www.openstreetmap.org/way/1565834021"
         },
         {
-          "id": "way/1396231184",
+          "id": "way/1580652955",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0635736,
+            19.9421586
           ],
           "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
         }
       ]
     },
@@ -1022,9 +963,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-23T15:54:49.073546+01:00",
-      "modifiedAt": "2026-12-23T15:54:49.073546+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -1045,18 +986,18 @@
           "osmUrl": "https://www.openstreetmap.org/way/1565834021"
         },
         {
-          "id": "way/1396231184",
+          "id": "way/1580652955",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0635736,
+            19.9421586
           ],
           "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
         }
       ]
     },
@@ -1081,9 +1022,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-19T14:15:22.718871+01:00",
-      "modifiedAt": "2026-12-19T14:15:22.718871+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -1104,18 +1045,18 @@
           "osmUrl": "https://www.openstreetmap.org/way/1565834021"
         },
         {
-          "id": "way/1396231184",
+          "id": "way/1580652955",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0635736,
+            19.9421586
           ],
           "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
         }
       ]
     },
@@ -1140,9 +1081,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-19T14:15:22.718871+01:00",
-      "modifiedAt": "2026-12-19T14:15:22.718871+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.08784,
         19.878055
@@ -1152,14 +1093,14 @@
           "id": "way/1151264578",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0874673,
-            19.8762468
+            50.0874457,
+            19.876123
           ],
           "fee": "no",
           "access": "yes",
-          "distanceMeters": 135,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874673%2C19.8762468",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874673%2C19.8762468",
+          "distanceMeters": 145,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874457%2C19.876123",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874457%2C19.876123",
           "osmUrl": "https://www.openstreetmap.org/way/1151264578"
         },
         {
@@ -1199,9 +1140,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-19T14:15:22.718871+01:00",
-      "modifiedAt": "2026-12-19T14:15:22.718871+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.08784,
         19.878055
@@ -1211,14 +1152,14 @@
           "id": "way/1151264578",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0874673,
-            19.8762468
+            50.0874457,
+            19.876123
           ],
           "fee": "no",
           "access": "yes",
-          "distanceMeters": 135,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874673%2C19.8762468",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874673%2C19.8762468",
+          "distanceMeters": 145,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874457%2C19.876123",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874457%2C19.876123",
           "osmUrl": "https://www.openstreetmap.org/way/1151264578"
         },
         {
@@ -1258,9 +1199,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Rydl%C3%B3wka%2C+Galeria+Bronowice+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-19T14:15:22.718871+01:00",
-      "modifiedAt": "2026-12-19T14:15:22.718871+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.08784,
         19.878055
@@ -1270,14 +1211,14 @@
           "id": "way/1151264578",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0874673,
-            19.8762468
+            50.0874457,
+            19.876123
           ],
           "fee": "no",
           "access": "yes",
-          "distanceMeters": 135,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874673%2C19.8762468",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874673%2C19.8762468",
+          "distanceMeters": 145,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874457%2C19.876123",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874457%2C19.876123",
           "osmUrl": "https://www.openstreetmap.org/way/1151264578"
         },
         {
@@ -1317,9 +1258,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-19T14:15:22.718871+01:00",
-      "modifiedAt": "2026-12-19T14:15:22.718871+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -1340,18 +1281,18 @@
           "osmUrl": "https://www.openstreetmap.org/way/1565834021"
         },
         {
-          "id": "way/1396231184",
+          "id": "way/1580652955",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0635736,
+            19.9421586
           ],
           "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
         }
       ]
     },
@@ -1376,9 +1317,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-23T15:54:49.073546+01:00",
-      "modifiedAt": "2026-12-23T15:54:49.073546+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -1399,18 +1340,18 @@
           "osmUrl": "https://www.openstreetmap.org/way/1565834021"
         },
         {
-          "id": "way/1396231184",
+          "id": "way/1580652955",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0635736,
+            19.9421586
           ],
           "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
         }
       ]
     },
@@ -1435,9 +1376,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-23T15:54:49.073546+01:00",
-      "modifiedAt": "2026-12-23T15:54:49.073546+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -1458,18 +1399,18 @@
           "osmUrl": "https://www.openstreetmap.org/way/1565834021"
         },
         {
-          "id": "way/1396231184",
+          "id": "way/1580652955",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0635736,
+            19.9421586
           ],
           "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
         }
       ]
     },
@@ -1496,7 +1437,7 @@
       "createdAt": "2026-12-23T15:54:49.073546+01:00",
       "modifiedAt": "2026-12-23T15:54:49.073546+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0614858,
         19.9364149
@@ -1553,9 +1494,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-23T15:54:49.073546+01:00",
-      "modifiedAt": "2026-12-23T15:54:49.073546+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0628889,
         19.936369
@@ -1576,18 +1517,18 @@
           "osmUrl": "https://www.openstreetmap.org/way/1565834021"
         },
         {
-          "id": "way/1396231184",
+          "id": "way/1580652955",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0630714,
-            19.9303023
+            50.0635736,
+            19.9421586
           ],
           "fee": "yes",
-          "access": "yes",
-          "distanceMeters": 434,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
-          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
         }
       ]
     },
@@ -1614,7 +1555,7 @@
       "createdAt": "2026-12-23T15:54:49.073546+01:00",
       "modifiedAt": "2026-12-23T15:54:49.073546+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "parking": []
     },
     {
@@ -1638,9 +1579,9 @@
       "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Rydl%C3%B3wka+ul.+W%C5%82odzimierza+Tetmajera+28%2C+31-352+Krak%C3%B3w",
       "timeUnknown": false,
       "createdAt": "2026-12-23T15:54:49.073546+01:00",
-      "modifiedAt": "2026-12-23T15:54:49.073546+01:00",
-      "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 1,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.08784,
         19.878055
@@ -1650,14 +1591,14 @@
           "id": "way/1151264578",
           "name": "Parking z mapy OpenStreetMap",
           "coordinates": [
-            50.0874673,
-            19.8762468
+            50.0874457,
+            19.876123
           ],
           "fee": "no",
           "access": "yes",
-          "distanceMeters": 135,
-          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874673%2C19.8762468",
-          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874673%2C19.8762468",
+          "distanceMeters": 145,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0874457%2C19.876123",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0874457%2C19.876123",
           "osmUrl": "https://www.openstreetmap.org/way/1151264578"
         },
         {
@@ -1699,7 +1640,7 @@
       "createdAt": "2026-12-23T15:54:49.073546+01:00",
       "modifiedAt": "2026-12-23T15:54:49.073546+01:00",
       "sequence": 0,
-      "checkedAt": "2026-12-23T15:54:49.073546+01:00",
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
       "coordinates": [
         50.0511519,
         19.9433276
@@ -1732,6 +1673,360 @@
           "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0522294%2C19.9429144",
           "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0522294%2C19.9429144",
           "osmUrl": "https://www.openstreetmap.org/way/1366789627"
+        }
+      ]
+    },
+    {
+      "id": "f04ac52498351b5550e24569@krakow-po-godzinach",
+      "sourceId": "muzeum-krakowa",
+      "sourceName": "Muzeum Krakowa",
+      "title": "Spotkania z szopkarzami mistrzami",
+      "url": "https://muzeumkrakowa.pl/kalendarium/spotkania-z-szopkarzami-mistrzami-3",
+      "start": "2027-01-22T10:00:00+01:00",
+      "end": null,
+      "venue": "Pałac Krzysztofory",
+      "address": "Rynek Główny 35, 31-011 Kraków",
+      "description": "W trakcie trwania pokonkursowej wystawy szopek krakowskich w przestrzeni wystawienniczej będą odbywały się spotkania z mistrzami szopkarstwa. Spotkania te będą stanowić…",
+      "category": "kultura",
+      "language": "do sprawdzenia",
+      "price": "Sprawdź u organizatora",
+      "free": null,
+      "status": "confirmed",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "timeUnknown": false,
+      "createdAt": "2026-12-26T15:12:22.735811+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 0,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
+      "coordinates": [
+        50.0628889,
+        19.936369
+      ],
+      "parking": [
+        {
+          "id": "way/1565834021",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0661974,
+            19.9354564
+          ],
+          "fee": "unknown",
+          "access": "unknown",
+          "distanceMeters": 374,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0661974%2C19.9354564",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564",
+          "osmUrl": "https://www.openstreetmap.org/way/1565834021"
+        },
+        {
+          "id": "way/1580652955",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0635736,
+            19.9421586
+          ],
+          "fee": "yes",
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
+        }
+      ]
+    },
+    {
+      "id": "b8637da0a64b3d771ea2e344@krakow-po-godzinach",
+      "sourceId": "muzeum-krakowa",
+      "sourceName": "Muzeum Krakowa",
+      "title": "Krakowski Babski Comber 2027: Próby Orkiestry Combrowej",
+      "url": "https://muzeumkrakowa.pl/kalendarium/krakowski-babski-comber-2027-proby-orkiestry-combrowej-1",
+      "start": "2027-01-23T10:00:00+01:00",
+      "end": null,
+      "venue": "Pałac Krzysztofory",
+      "address": "Rynek Główny 35, 31-011 Kraków",
+      "description": "Próby odbywają się w formie warsztatów krakowskich melodii combrowych z krakowiakami na czele oraz grania do tańca z uważnością na tancerzy i śpiewaków. To dzięki takim…",
+      "category": "kultura",
+      "language": "do sprawdzenia",
+      "price": "Bezpłatne",
+      "free": true,
+      "status": "confirmed",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "timeUnknown": false,
+      "createdAt": "2026-12-26T15:12:22.735811+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 0,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
+      "coordinates": [
+        50.0628889,
+        19.936369
+      ],
+      "parking": [
+        {
+          "id": "way/1565834021",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0661974,
+            19.9354564
+          ],
+          "fee": "unknown",
+          "access": "unknown",
+          "distanceMeters": 374,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0661974%2C19.9354564",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564",
+          "osmUrl": "https://www.openstreetmap.org/way/1565834021"
+        },
+        {
+          "id": "way/1580652955",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0635736,
+            19.9421586
+          ],
+          "fee": "yes",
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
+        }
+      ]
+    },
+    {
+      "id": "c034c4c9e63166079a6da619@krakow-po-godzinach",
+      "sourceId": "muzeum-krakowa",
+      "sourceName": "Muzeum Krakowa",
+      "title": "Szopki w mieście - spacer edukacyjny",
+      "url": "https://muzeumkrakowa.pl/kalendarium/szopki-w-miescie-spacer-edukacyjny-21",
+      "start": "2027-01-23T11:00:00+01:00",
+      "end": null,
+      "venue": "Pałac Krzysztofory",
+      "address": "Rynek Główny 35, 31-011 Kraków",
+      "description": "Prawie czterdzieści misternie wykonanych szopek krakowskich autorstwa wielokrotnie nagradzanych szopkarzy zostało rozmieszczonych w przestrzeni miasta: w szklanych…",
+      "category": "historia",
+      "language": "do sprawdzenia",
+      "price": "32 zł",
+      "free": false,
+      "status": "confirmed",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "timeUnknown": false,
+      "createdAt": "2026-12-26T15:12:22.735811+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 0,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
+      "coordinates": [
+        50.0628889,
+        19.936369
+      ],
+      "parking": [
+        {
+          "id": "way/1565834021",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0661974,
+            19.9354564
+          ],
+          "fee": "unknown",
+          "access": "unknown",
+          "distanceMeters": 374,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0661974%2C19.9354564",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564",
+          "osmUrl": "https://www.openstreetmap.org/way/1565834021"
+        },
+        {
+          "id": "way/1580652955",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0635736,
+            19.9421586
+          ],
+          "fee": "yes",
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
+        }
+      ]
+    },
+    {
+      "id": "4b9502198cc2d96194dba312@krakow-po-godzinach",
+      "sourceId": "muzeum-krakowa",
+      "sourceName": "Muzeum Krakowa",
+      "title": "Drążenie miasta: Warsztaty kaletnicze dla dorosłych",
+      "url": "https://muzeumkrakowa.pl/kalendarium/drazenie-miasta-warsztaty-kaletnicze-dla-doroslych",
+      "start": "2027-01-23T12:00:00+01:00",
+      "end": null,
+      "venue": "Rynek Podziemny",
+      "address": "Rynek Główny 1, 31-042 Kraków",
+      "description": "W trakcie tegorocznego święta Rynku Podziemnego skupimy się na północy – czwartej ze stron świata prezentowanych w ramach naszego cyklu. Zjawiska omawiane w poprzednich…",
+      "category": "kultura",
+      "language": "do sprawdzenia",
+      "price": "50 zł",
+      "free": false,
+      "status": "confirmed",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rynek+Podziemny+Rynek+G%C5%82%C3%B3wny+1%2C+31-042+Krak%C3%B3w",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Rynek+Podziemny+Rynek+G%C5%82%C3%B3wny+1%2C+31-042+Krak%C3%B3w",
+      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Rynek+Podziemny+Rynek+G%C5%82%C3%B3wny+1%2C+31-042+Krak%C3%B3w",
+      "timeUnknown": false,
+      "createdAt": "2026-12-26T15:12:22.735811+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 0,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
+      "coordinates": [
+        50.0614858,
+        19.9364149
+      ],
+      "parking": [
+        {
+          "id": "way/234010338",
+          "name": "Parking franciszkanów",
+          "coordinates": [
+            50.0583338,
+            19.9361478
+          ],
+          "fee": "yes",
+          "access": "yes",
+          "distanceMeters": 351,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0583338%2C19.9361478",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0583338%2C19.9361478",
+          "osmUrl": "https://www.openstreetmap.org/way/234010338"
+        },
+        {
+          "id": "way/1396231184",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0630714,
+            19.9303023
+          ],
+          "fee": "yes",
+          "access": "yes",
+          "distanceMeters": 471,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0630714%2C19.9303023",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0630714%2C19.9303023",
+          "osmUrl": "https://www.openstreetmap.org/way/1396231184"
+        }
+      ]
+    },
+    {
+      "id": "6466a500bf6023e1c62b0873@krakow-po-godzinach",
+      "sourceId": "muzeum-krakowa",
+      "sourceName": "Muzeum Krakowa",
+      "title": "Szopki w mieście - spacer edukacyjny",
+      "url": "https://muzeumkrakowa.pl/kalendarium/szopki-w-miescie-spacer-edukacyjny-22",
+      "start": "2027-01-24T11:00:00+01:00",
+      "end": null,
+      "venue": "Pałac Krzysztofory",
+      "address": "Rynek Główny 35, 31-011 Kraków",
+      "description": "Prawie czterdzieści misternie wykonanych szopek krakowskich autorstwa wielokrotnie nagradzanych szopkarzy zostało rozmieszczonych w przestrzeni miasta: w szklanych…",
+      "category": "historia",
+      "language": "do sprawdzenia",
+      "price": "32 zł",
+      "free": false,
+      "status": "confirmed",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Pa%C5%82ac+Krzysztofory+Rynek+G%C5%82%C3%B3wny+35%2C+31-011+Krak%C3%B3w",
+      "timeUnknown": false,
+      "createdAt": "2026-12-26T15:12:22.735811+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 0,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
+      "coordinates": [
+        50.0628889,
+        19.936369
+      ],
+      "parking": [
+        {
+          "id": "way/1565834021",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0661974,
+            19.9354564
+          ],
+          "fee": "unknown",
+          "access": "unknown",
+          "distanceMeters": 374,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0661974%2C19.9354564",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0661974%2C19.9354564",
+          "osmUrl": "https://www.openstreetmap.org/way/1565834021"
+        },
+        {
+          "id": "way/1580652955",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0635736,
+            19.9421586
+          ],
+          "fee": "yes",
+          "access": "unknown",
+          "distanceMeters": 420,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0635736%2C19.9421586",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0635736%2C19.9421586",
+          "osmUrl": "https://www.openstreetmap.org/way/1580652955"
+        }
+      ]
+    },
+    {
+      "id": "1de4b26524cf8cb9f081b747@krakow-po-godzinach",
+      "sourceId": "muzeum-krakowa",
+      "sourceName": "Muzeum Krakowa",
+      "title": "Oprowadzanie kuratorskie po wystawie Fabryka Schindlera – historie miejsca",
+      "url": "https://muzeumkrakowa.pl/kalendarium/oprowadzanie-kuratorskie-po-wystawie-fabryka-schindlera-historie-miejsca-4",
+      "start": "2027-01-24T11:00:00+01:00",
+      "end": null,
+      "venue": "Fabryka Emalia Oskara Schindlera",
+      "address": "ul. Lipowa 4, 30-702 Kraków",
+      "description": "Zapraszamy na kolejne oprowadzanie kuratorskie po wystawie \"Fabryka Schindlera. Historie miejsca\". W trakcie oprowadzania uczestnicy poznają przemysłową historię…",
+      "category": "historia",
+      "language": "do sprawdzenia",
+      "price": "Sprawdź u organizatora",
+      "free": null,
+      "status": "confirmed",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fabryka+Emalia+Oskara+Schindlera+ul.+Lipowa+4%2C+30-702+Krak%C3%B3w",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Fabryka+Emalia+Oskara+Schindlera+ul.+Lipowa+4%2C+30-702+Krak%C3%B3w",
+      "parkingSearchUrl": "https://www.google.com/maps/search/?api=1&query=parking+near+Fabryka+Emalia+Oskara+Schindlera+ul.+Lipowa+4%2C+30-702+Krak%C3%B3w",
+      "timeUnknown": false,
+      "createdAt": "2026-12-26T15:12:22.735811+01:00",
+      "modifiedAt": "2026-12-26T15:12:22.735811+01:00",
+      "sequence": 0,
+      "checkedAt": "2026-12-26T15:12:22.735811+01:00",
+      "coordinates": [
+        50.0478769,
+        19.9613687
+      ],
+      "parking": [
+        {
+          "id": "way/306992937",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0473054,
+            19.9579347
+          ],
+          "fee": "yes",
+          "access": "yes",
+          "distanceMeters": 253,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0473054%2C19.9579347",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0473054%2C19.9579347",
+          "osmUrl": "https://www.openstreetmap.org/way/306992937"
+        },
+        {
+          "id": "way/1263777588",
+          "name": "Parking z mapy OpenStreetMap",
+          "coordinates": [
+            50.0492295,
+            19.9644492
+          ],
+          "fee": "unknown",
+          "access": "unknown",
+          "distanceMeters": 266,
+          "mapUrl": "https://www.google.com/maps/search/?api=1&query=50.0492295%2C19.9644492",
+          "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=50.0492295%2C19.9644492",
+          "osmUrl": "https://www.openstreetmap.org/way/1263777588"
         }
       ]
     }
